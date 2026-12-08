@@ -7,6 +7,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Why this call: BTC bounced 18% off $40,864 into a waiting market, so the
+// sharpest thesis is the breakout, not the range — the Fed decision is the
+// one event that can release it within 24 hours, and $46,000 is the level
+// where the rebound story breaks. A hedged call would say nothing here.
+
 const CALL =
   "Bitcoin breaks above $48,770 and closes over $49,500 tomorrow as the Fed's Wednesday rate decision lifts the waiting market and squeezes shorts after the 18% rebound from $40,864. The call is dead on a daily close below $46,000.";
 
